@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-ssrf-guard
+      name: "dsh-ssrf-guard"
